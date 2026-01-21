@@ -14,16 +14,77 @@
     <main>
         <form>
             <h2>Event RSVP</h2>
-            <div>
-                <label>First Name</label>
-                <input type="text" />
+            <div id = "infoBlock">
+                <div class="input-row">
+                    <div class="enterInfo">
+                        <label for = "first-name">First Name</label>
+                        <input type="text"  id = "first-name"/>
+                    </div>
+                    <div class="enterInfo">
+                        <label for = "last-name">Last Name</label>
+                        <input type="text" id = "last-name"/>
+                    </div>
+                </div>
+                <div class="input-row">
+                    <div class="enterInfo">
+                        <label for = "email">Email</label>
+                        <input type="text" id ="email"/>
+                    </div>
+                    <div class="enterInfo">
+                        <label for = "tickets">Number of Tickets</label>
+                        <input type="number" id = "tickets"/>
+                    </div>
+                </div>
             </div>
-            <div>
-                <label>Last Name</label>
-                <input type="text" />
+            <fieldset id = "Lunch">
+            <legend>Lunch Preference</legend>
+                <div  class="checkbox-field">
+                    <input type="radio" id="lunchItem" name="chicken" value="chicken" />
+                    <label for="chicken">Chicken</label>
+                </div>
+                <div  class="checkbox-field">
+                    <input type="radio" id="lunchItem" name="fish" value="fish" />
+                    <label for="fish">Fish</label>
+                </div>
+                <div  class="checkbox-field">
+                    <input type="radio" id="lunchItem" name="vegetarian" value="vegetarian" />
+                    <label for="vegetarian">Vegetarian</label>
+                </div>
+            </fieldset>
+            <fieldset id = "sessions">
+            <legend>Select Workshop Sessions(Check all that apply)</legend>
+                <div class="radio-field">
+                    <input type="checkbox" id="sessionOption" name="sessions" value="sessions" />
+                    <label for="chicken">Sessions 1</label>
+                </div>
+                <div class="radio-field">
+                    <input type="checkbox" id="sessionOption2" name="sessions2" value="sessions2" />
+                    <label for="fish">Sessions 3</label>
+                </div>
+                <div class="radio-field">
+                    <input type="checkbox" id="sessionOption3" name="sessions3" value="sessions3" />
+                    <label for="vegetarian">Sessions 3</label>
+                </div>
+                <div class="radio-field">
+                    <input type="checkbox" id="sessionOption4" name="sessions4" value="sessions4" />
+                    <label for="chicken">Sessions 4</label>
+                </div>
+                <div class="radio-field">
+                    <input type="checkbox" id="sessionOption5" name="sessions5" value="sessions5" />
+                    <label for="chicken">Sessions 5</label>
+                </div>
+            </fieldset>
+            <div id = "requests">
+                <label for="notes">Special Requests or Notes</label>
+                <textarea 
+                    id="notes" 
+                    rows="5" 
+                    cols="40" 
+                    placeholder="Requests" 
+                    name="notes">
+                </textarea>
             </div>
-            <button type="submit">Complete RSVP/button>
-
+            <button type="submit">Complete RSVP</button>
         </form>
     </main>
     <footer>
