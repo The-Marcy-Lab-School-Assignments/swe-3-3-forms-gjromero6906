@@ -14,6 +14,7 @@
     <main>
         <form>
             <h2>Event RSVP</h2>
+            <hr>
             <div id = "infoBlock">
                 <div class="input-row">
                     <div class="enterInfo">
@@ -36,21 +37,23 @@
                     </div>
                 </div>
             </div>
-            <fieldset id = "Lunch">
-            <legend>Lunch Preference</legend>
-                <div  class="checkbox-field">
-                    <input type="radio" id="lunchItem" name="chicken" value="chicken" />
-                    <label for="chicken">Chicken</label>
-                </div>
-                <div  class="checkbox-field">
-                    <input type="radio" id="lunchItem" name="fish" value="fish" />
-                    <label for="fish">Fish</label>
-                </div>
-                <div  class="checkbox-field">
-                    <input type="radio" id="lunchItem" name="vegetarian" value="vegetarian" />
-                    <label for="vegetarian">Vegetarian</label>
-                </div>
-            </fieldset>
+            <div id = "lunchBlock">
+                <fieldset id = "Lunch">
+                <legend>Lunch Preference</legend>
+                    <div  class="checkbox-field">
+                        <input type="radio" id="lunchItem" name="chicken" value="chicken" />
+                        <label for="chicken">Chicken</label>
+                    </div>
+                    <div  class="checkbox-field">
+                        <input type="radio" id="lunchItem" name="fish" value="fish" />
+                        <label for="fish">Fish</label>
+                    </div>
+                    <div  class="checkbox-field">
+                        <input type="radio" id="lunchItem" name="vegetarian" value="vegetarian" />
+                        <label for="vegetarian">Vegetarian</label>
+                    </div>
+                </fieldset>
+            </div>
             <fieldset id = "sessions">
             <legend>Select Workshop Sessions(Check all that apply)</legend>
                 <div class="radio-field">
@@ -77,12 +80,11 @@
             <div id = "requests">
                 <label for="notes">Special Requests or Notes</label>
                 <textarea 
-                    id="notes" 
-                    rows="5" 
-                    cols="40" 
-                    placeholder="Requests" 
-                    name="notes">
-                </textarea>
+                    id="notes",
+                    rows="5", 
+                    cols="40", 
+                    placeholder="Dietary resections,accessibility needs,questions,etc",
+                    name="notes"></textarea>
             </div>
             <button type="submit">Complete RSVP</button>
         </form>
